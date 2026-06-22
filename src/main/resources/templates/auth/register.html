@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeUET Login</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <main class="form-shell">
+      <section class="auth-card">
+        <a
+          class="logo"
+          href="/"
+          style="justify-content: center; margin-bottom: 16px"
+          ><span class="logo-mark">C</span><span>CodeUET</span></a
+        >
+        <div data-auth-panel="register">
+          <h2>Register</h2>
+          <form>
+            <div class="form-group">
+              <label>Tên tài khoản</label
+              ><input
+                class="input"
+                pattern="[a-z0-9]+"
+                placeholder="dungchu_thuong"
+              /><small class="hint"
+                >Chỉ dùng chữ thường và số, không dấu, không khoảng trắng</small
+              >
+            </div>
+            <div class="form-group">
+              <label>Email</label
+              ><input
+                class="input"
+                type="email"
+                placeholder="you@example.com"
+              />
+            </div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label>Mật khẩu</label><input class="input" type="password" />
+              </div>
+              <div class="form-group">
+                <label>Nhập lại mật khẩu</label
+                ><input class="input" type="password" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Họ và tên</label
+              ><input class="input" placeholder="Nguyễn Văn A" />
+            </div>
+
+            <button
+              type="button"
+              class="btn btn-primary"
+              style="width: 100%"
+              data-fake-submit
+            >
+              Đăng ký
+            </button>
+            <p
+              data-ui-message
+              class="hint"
+              style="text-align: center; margin-top: 12px"
+            ></p>
+          </form>
+          <p class="auth-switch">
+            Đã có tài khoản?
+            <a href="/login" data-auth-target="login">Đăng nhập</a>
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

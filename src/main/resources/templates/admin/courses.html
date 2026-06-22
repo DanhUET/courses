@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODEUET_ADMIN - Course</title>
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="admin-body">
+    <div class="admin-layout">
+      <div th:replace="~{utils/sidebar :: adminSidebar('courses')}"></div>
+      <main class="admin-main">
+        <div th:replace="~{utils/header_admin :: adminHeader}"></div>
+        <section class="admin-content">
+          <div class="admin-title">
+            <h1>Course</h1>
+            <p>Quản lý khóa học.</p>
+          </div>
+          <br />
+          <div class="toolbar">
+            <div class="search-box"><input placeholder="Tìm course..." /></div>
+            <button class="btn btn-primary">+ Add Course</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Owner</th>
+                <th>Price</th>
+                <th>Lessons</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+              <tr>
+                <td>C001</td>
+                <td>Cơ Sở Dữ Liệu Và SQL</td>
+                <td>Đội Ngũ UET</td>
+                <td>2,400,000đ</td>
+                <td>32</td>
+                <td><span class="badge active">Published</span></td>
+                <td>
+                  <div class="admin-actions">
+                    <button class="btn btn-sm btn-outline">Edit</button
+                    ><button class="btn btn-sm btn-danger">Delete</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>C002</td>
+                <td>Java Spring Boot</td>
+                <td>Đội Ngũ UET</td>
+                <td>2,900,000đ</td>
+                <td>48</td>
+                <td><span class="badge draft">Draft</span></td>
+                <td>
+                  <div class="admin-actions">
+                    <button class="btn btn-sm btn-outline">Edit</button
+                    ><button class="btn btn-sm btn-danger">Delete</button>
+                  </div>
+                </td>
+              </tr>
+            </table>
+          </div>
+          <br />
+          <div class="modal-card">
+            <h3 class="card-title">Form Course</h3>
+            <div class="form-grid">
+              <input class="input" placeholder="Course title" /><input
+                class="input"
+                placeholder="Price"
+              /><input class="input" placeholder="Owner" /><select>
+                <option>Published</option>
+                <option>Draft</option>
+              </select>
+            </div>
+            <br /><textarea placeholder="Description"></textarea>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

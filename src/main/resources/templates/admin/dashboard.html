@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODEUET_ADMIN - Dashboard</title>
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body class="admin-body">
+    <div class="admin-layout">
+      <div th:replace="~{utils/sidebar :: adminSidebar('dashboard')}"></div>
+      <main class="admin-main">
+        <div th:replace="~{utils/header_admin :: adminHeader}"></div>
+        <section class="admin-content">
+          <div class="admin-title">
+            <h1>Dashboard</h1>
+            <p>Tổng quan hệ thống CodeUET - dữ liệu mẫu.</p>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-card">
+              <span>Users</span><strong>1,248</strong>
+            </div>
+            <div class="stat-card"><span>Courses</span><strong>18</strong></div>
+            <div class="stat-card">
+              <span>Lessons</span><strong>126</strong>
+            </div>
+            <div class="stat-card">
+              <span>Submissions</span><strong>8,420</strong>
+            </div>
+          </div>
+          <div class="grid grid-2">
+            <div class="card">
+              <div class="card-body">
+                <h3 class="card-title">Hoạt động gần đây</h3>
+                <div class="testcase">
+                  <span>User mới đăng ký</span><span>5 phút trước</span>
+                </div>
+                <div class="testcase">
+                  <span>Contest được tạo</span><span>1 giờ trước</span>
+                </div>
+                <div class="testcase">
+                  <span>Lesson được cập nhật</span><span>Hôm nay</span>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-body">
+                <h3 class="card-title">Tiến độ submission</h3>
+                <div class="progress-bar"><span style="width: 72%"></span></div>
+                <p class="card-text">
+                  72% bài nộp được accepted trong tuần này.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

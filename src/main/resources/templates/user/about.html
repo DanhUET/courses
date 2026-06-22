@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Về chúng tôi - CodeHUBT</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <div th:replace="~{utils/header :: siteHeader}"></div>
+      <main class="main">
+        <section class="banner">
+          <div class="container">
+            <h1>Về chúng tôi</h1>
+            <p>
+              CodeUET là nền tảng học lập trình và luyện thi lập trình dành cho
+              sinh viên.
+            </p>
+          </div>
+        </section>
+        <section class="section">
+          <div class="container grid grid-2">
+            <div>
+              <h2 class="card-title" style="font-size: 36px">Sứ mệnh</h2>
+              <p class="card-text">
+                Xây dựng môi trường học tập thực hành, giúp sinh viên tự luyện
+                code, học bài bản và theo dõi tiến độ bằng hệ thống bài tập,
+                contest, leaderboard.
+              </p>
+              <ul class="checklist">
+                <li>Học qua dự án và bài tập</li>
+                <li>Giao diện dễ dùng cho học viên</li>
+                <li>Admin quản lý khóa học, lesson, user, role</li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="card-body">
+                <div
+                  class="stat-grid"
+                  style="grid-template-columns: repeat(2, 1fr); margin: 0"
+                >
+                  <div class="stat-card">
+                    <span>Students</span><strong>1.2k</strong>
+                  </div>
+                  <div class="stat-card">
+                    <span>Courses</span><strong>18</strong>
+                  </div>
+                  <div class="stat-card">
+                    <span>Submissions</span><strong>8.4k</strong>
+                  </div>
+                  <div class="stat-card">
+                    <span>Contests</span><strong>24</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div th:replace="~{utils/footer :: siteFooter}"></div>
+    </div>
+  </body>
+</html>

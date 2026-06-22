@@ -1,0 +1,56 @@
+<aside th:fragment="adminSidebar(activePage)" class="admin-sidebar">
+  <div class="admin-brand"><span class="logo-mark">D</span>UETCODE</div>
+
+  <nav class="admin-nav">
+    <a
+      th:href="@{/admin/dashboard}"
+      th:classappend="${activePage == 'dashboard'} ? ' active' : ''"
+    >
+      <span>📊</span>Dashboard
+    </a>
+
+    <a
+      th:href="@{/admin/users}"
+      th:classappend="${activePage == 'users'} ? ' active' : ''"
+    >
+      <span>👥</span>User
+    </a>
+
+    <a
+      th:href="@{/admin/courses}"
+      th:classappend="${activePage == 'courses'} ? ' active' : ''"
+    >
+      <span>📦</span>Course
+    </a>
+
+    <a
+      th:href="@{/admin/roles}"
+      th:classappend="${activePage == 'roles'} ? ' active' : ''"
+    >
+      <span>🛡️</span>Role
+    </a>
+
+    <a
+      th:href="@{/admin/lessons}"
+      th:classappend="${activePage == 'lessons'} ? ' active' : ''"
+    >
+      <span>📚</span>Lesson
+    </a>
+
+    <a th:href="@{/}"> <span>🏠</span>Client UI </a>
+  </nav>
+
+  <!-- <div
+    style="
+      position: absolute;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      color: #94a3b8;
+      font-size: 13px;
+    "
+  >
+    Logged in as:<br />
+    <b style="color: #fff">CODEUET</b>
+  </div> -->
+</aside>

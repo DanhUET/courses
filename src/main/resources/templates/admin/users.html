@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODEUET_ADMIN - User</title>
+    <link rel="stylesheet" href="../assets/css/main.css" />
+  </head>
+  <body class="admin-body">
+    <div class="admin-layout">
+      <div th:replace="~{utils/sidebar :: adminSidebar('users')}"></div>
+      <main class="admin-main">
+        <div th:replace="~{utils/header_admin :: adminHeader}"></div>
+        <section class="admin-content">
+          <div class="admin-title">
+            <h1>User</h1>
+            <p>Quản lý tài khoản người dùng.</p>
+          </div>
+          <br />
+          <div class="toolbar">
+            <div class="search-box">
+              <input placeholder="Tìm user..." /><select>
+                <option>Status</option>
+                <option>Active</option>
+                <option>Locked</option>
+              </select>
+            </div>
+            <button class="btn btn-primary">+ Add User</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <tr>
+                <th>ID</th>
+                <th>Username</th>
+                <th>Email</th>
+                <th>Full name</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+              <tr>
+                <td>U001</td>
+                <td>phanthanh</td>
+                <td>phan@example.com</td>
+                <td>Phan Thanh</td>
+                <td>STUDENT</td>
+                <td><span class="badge active">Active</span></td>
+                <td>
+                  <div class="admin-actions">
+                    <button class="btn btn-sm btn-outline">Edit</button
+                    ><button class="btn btn-sm btn-danger">Lock</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>U002</td>
+                <td>admin</td>
+                <td>admin@codeUET.vn</td>
+                <td>Admin UET</td>
+                <td>ADMIN</td>
+                <td><span class="badge active">Active</span></td>
+                <td>
+                  <div class="admin-actions">
+                    <button class="btn btn-sm btn-outline">Edit</button
+                    ><button class="btn btn-sm btn-danger">Lock</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>U003</td>
+                <td>student02</td>
+                <td>student02@example.com</td>
+                <td>Nguyễn Minh</td>
+                <td>STUDENT</td>
+                <td><span class="badge lock">Locked</span></td>
+                <td>
+                  <div class="admin-actions">
+                    <button class="btn btn-sm btn-outline">Edit</button
+                    ><button class="btn btn-sm btn-success">Unlock</button>
+                  </div>
+                </td>
+              </tr>
+            </table>
+          </div>
+          <br />
+          <div class="modal-card">
+            <h3 class="card-title">Form Add/Edit User</h3>
+            <div class="form-grid">
+              <input class="input" placeholder="Username" /><input
+                class="input"
+                placeholder="Email"
+              /><input class="input" placeholder="Full name" /><select>
+                <option>STUDENT</option>
+                <option>ADMIN</option>
+              </select>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="../assets/js/ui.js"></script>
+  </body>
+</html>

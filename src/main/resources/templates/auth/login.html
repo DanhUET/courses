@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UETCODE Login</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <main class="form-shell">
+      <section class="auth-card">
+        <a
+          href="/"
+          class="logo"
+          style="justify-content: center; margin-bottom: 16px"
+          ><span class="logo-mark">C</span><span>UETCODE</span></a
+        >
+        <div data-auth-panel="login">
+          <h2>Login</h2>
+          <form>
+            <div class="form-group">
+              <label>Tên tài khoản hoặc Email</label
+              ><input class="input" placeholder="username@email.com" />
+            </div>
+            <div class="form-group">
+              <label>Mật khẩu</label
+              ><input class="input" type="password" placeholder="••••••••" />
+            </div>
+            <button
+              type="button"
+              class="btn btn-primary"
+              style="width: 100%"
+              data-fake-submit
+            >
+              Đăng nhập
+            </button>
+            <p
+              data-ui-message
+              class="hint"
+              style="text-align: center; margin-top: 12px"
+            ></p>
+          </form>
+          <p class="auth-switch">
+            Chưa có tài khoản?
+            <a href="/register" data-auth-target="register">Đăng ký</a>
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

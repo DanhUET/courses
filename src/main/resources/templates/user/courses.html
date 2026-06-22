@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khóa học - CodeUET</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <div th:replace="~{utils/header :: siteHeader}"></div>
+      <main class="main">
+        <section class="banner">
+          <div class="container">
+            <h1>Khóa học</h1>
+            <p>
+              Danh sách giao diện khóa học tĩnh, gồm bộ lọc, card khóa học và
+              thông tin giảng viên.
+            </p>
+          </div>
+        </section>
+        <section class="section section-soft">
+          <div class="container">
+            <div class="toolbar">
+              <div class="search-box">
+                <input placeholder="Tìm khóa học..." /><select>
+                  <option>Tất cả cấp độ</option>
+                  <option>Cơ bản</option>
+                  <option>Nâng cao</option>
+                </select>
+              </div>
+              <a class="btn btn-primary" href="course-detail.html"
+                >Xem chi tiết mẫu</a
+              >
+            </div>
+            <div class="grid grid-3">
+              <article class="card course-card">
+                <a href="course-detail.html" class="course-thumb sql"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(120 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="course-detail.html">Cơ Sở Dữ Liệu Và SQL</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">2,400,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card course-card">
+                <a href="course-detail.html" class="course-thumb java"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(96 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="course-detail.html">Lập trình Java Spring Boot</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">2,900,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card course-card">
+                <a href="course-detail.html" class="course-thumb web"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(148 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="course-detail.html">HTML CSS JavaScript Cơ Bản</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">1,800,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card course-card">
+                <a href="course-detail.html" class="course-thumb algo"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(132 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="course-detail.html"
+                      >Cấu trúc dữ liệu & Giải thuật</a
+                    >
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">2,200,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card course-card">
+                <a href="course-detail.html" class="course-thumb web"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(75 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="course-detail.html">Xây dựng REST API</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">2,600,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card course-card">
+                <a href="course-detail.html" class="course-thumb java"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(64 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="course-detail.html">Docker cho dự án Judge</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">1,500,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div th:replace="~{utils/footer :: siteFooter}"></div>
+    </div>
+  </body>
+</html>

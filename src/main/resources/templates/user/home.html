@@ -1,0 +1,247 @@
+<!doctype html>
+
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang chủ - CodeUET</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <div th:replace="~{utils/header :: siteHeader}"></div>
+      <main class="main">
+        <section class="hero">
+          <div class="container hero-grid">
+            <div>
+              <div class="eyebrow">🚀 Nền tảng học lập trình CodeUET</div>
+              <h1>CodeUET dream-winged patchwork</h1>
+              <p>
+                Hệ thống cung cấp khóa học lập trình, bài tập thực hành, bài
+                kiểm tra và cuộc thi giúp sinh viên IT phát triển kiến thức và
+                kỹ năng nghề nghiệp.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="/courses">Các khóa học</a
+                ><a
+                  class="btn btn-outline"
+                  href="/register"
+                  style="background: white"
+                  >Đăng ký ngay</a
+                >
+              </div>
+            </div>
+            <div class="hero-card">
+              <div class="terminal">
+                <div class="terminal-top">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                </div>
+                <div class="code-line">
+                  <span class="code-key">public class</span> Main &#123;
+                </div>
+                <div class="code-line">
+                  &nbsp;&nbsp;<span class="code-key">public static void</span>
+                  <span class="code-func">main</span>() &#123;
+                </div>
+                <div class="code-line">
+                  &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<span
+                    class="code-ok"
+                    >"Hello CodeUET"</span
+                  >);
+                </div>
+                <div class="code-line">&nbsp;&nbsp;&#125;</div>
+                <div class="code-line">&#125;</div>
+              </div>
+              <div class="metric-row">
+                <div class="metric">
+                  <strong>120+</strong><span>Bài học</span>
+                </div>
+                <div class="metric">
+                  <strong>1.8k</strong><span>Submit</span>
+                </div>
+                <div class="metric">
+                  <strong>24</strong><span>Contest</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section section-soft">
+          <div class="container">
+            <div class="section-title">
+              <h2>Khóa học tại CodeUET</h2>
+              <p>
+                Các khóa học được trình bày lại bằng giao diện tĩnh, sử dụng dữ
+                liệu mẫu thay cho dữ liệu backend.
+              </p>
+            </div>
+            <div class="grid grid-3">
+              <article class="card course-card">
+                <a href="/course-detail" class="course-thumb sql"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(120 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="/course-detail">Cơ Sở Dữ Liệu Và SQL</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">2,400,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card course-card">
+                <a href="/course-detail" class="course-thumb java"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(96 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="/course-detail">Lập trình Java Spring Boot</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">2,900,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card course-card">
+                <a href="/course-detail" class="course-thumb web"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(148 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="/course-detail">HTML CSS JavaScript Cơ Bản</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">1,800,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card course-card">
+                <a href="/course-detail" class="course-thumb algo"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(132 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="/course-detail">Cấu trúc dữ liệu & Giải thuật</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">2,200,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card course-card">
+                <a href="/course-detail" class="course-thumb web"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(75 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="/course-detail">Xây dựng REST API</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">2,600,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card course-card">
+                <a href="/course-detail" class="course-thumb java"></a>
+                <div class="card-body">
+                  <div class="rating">
+                    ★★★★★ <span style="color: #64748b">(64 Đánh Giá)</span>
+                  </div>
+                  <h3 class="card-title">
+                    <a href="/course-detail">Docker cho dự án Judge</a>
+                  </h3>
+                  <div class="owner">
+                    <span class="avatar-sm">H</span><span>Đội Ngũ UET</span>
+                  </div>
+                  <div class="price">
+                    <span class="price-new">1,500,000đ</span
+                    ><span class="price-old">6,000,000đ</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="container grid grid-2">
+            <div>
+              <div
+                class="section-title"
+                style="text-align: left; margin-bottom: 18px"
+              >
+                <h2>Về CodeUET</h2>
+                <p>
+                  Nền tảng được xây dựng bởi nhóm sinh viên có chung niềm đam mê
+                  với công nghệ và chia sẻ kiến thức.
+                </p>
+              </div>
+              <p class="card-text">
+                CodeUET tập trung vào học qua thực hành: đọc bài học, giải bài
+                code, xem kết quả nộp bài, thi thử và theo dõi thứ hạng. Bản này
+                chỉ dựng giao diện nên mọi dữ liệu đang là mock data.
+              </p>
+              <div class="pill-row">
+                <span class="pill">HTML/CSS</span
+                ><span class="pill">Practice</span
+                ><span class="pill">Contest</span
+                ><span class="pill">Admin UI</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-body">
+                <h3 class="card-title">Lộ trình học gợi ý</h3>
+                <div class="testcase">
+                  <span>1. Cơ bản lập trình</span><b>25%</b>
+                </div>
+                <div class="progress-bar"><span style="width: 25%"></span></div>
+                <br />
+                <div class="testcase">
+                  <span>2. Cấu trúc dữ liệu</span><b>60%</b>
+                </div>
+                <div class="progress-bar"><span style="width: 60%"></span></div>
+                <br />
+                <div class="testcase">
+                  <span>3. Backend & Docker</span><b>40%</b>
+                </div>
+                <div class="progress-bar"><span style="width: 40%"></span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div th:replace="~{utils/footer :: siteFooter}"></div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODEUET_ADMIN - Role</title>
+    <link rel="stylesheet" href="../assets/css/main.css" />
+  </head>
+  <body class="admin-body">
+    <div class="admin-layout">
+      <div th:replace="~{utils/sidebar :: adminSidebar('roles')}"></div>
+      <main class="admin-main">
+        <div th:replace="~{utils/header_admin :: adminHeader}"></div>
+        <section class="admin-content">
+          <div class="admin-title">
+            <h1>Role</h1>
+            <p>Quản lý vai trò và quyền.</p>
+          </div>
+          <br />
+          <div class="toolbar">
+            <div class="search-box"><input placeholder="Tìm role..." /></div>
+            <button class="btn btn-primary">+ Add Role</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <tr>
+                <th>ID</th>
+                <th>Role name</th>
+                <th>Description</th>
+                <th>Permissions</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+              <tr>
+                <td>R001</td>
+                <td>ADMIN</td>
+                <td>Toàn quyền quản trị</td>
+                <td>user:create, course:update, role:assign</td>
+                <td><span class="badge active">Active</span></td>
+                <td><button class="btn btn-sm btn-outline">Edit</button></td>
+              </tr>
+              <tr>
+                <td>R002</td>
+                <td>TEACHER</td>
+                <td>Quản lý bài học và chấm điểm</td>
+                <td>lesson:create, submission:review</td>
+                <td><span class="badge active">Active</span></td>
+                <td><button class="btn btn-sm btn-outline">Edit</button></td>
+              </tr>
+              <tr>
+                <td>R003</td>
+                <td>STUDENT</td>
+                <td>Học viên</td>
+                <td>course:view, submit:create</td>
+                <td><span class="badge active">Active</span></td>
+                <td><button class="btn btn-sm btn-outline">Edit</button></td>
+              </tr>
+            </table>
+          </div>
+          <br />
+          <div class="modal-card">
+            <h3 class="card-title">Assign Permission</h3>
+            <div class="pill-row">
+              <span class="pill">user:view</span
+              ><span class="pill">course:create</span
+              ><span class="pill">lesson:update</span
+              ><span class="pill">contest:score</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
