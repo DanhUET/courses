@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Submissions - CodeHUBT</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <div th:replace="~{utils/header :: siteHeader('practice')}"></div>
+      <main class="main">
+        <section class="banner">
+          <div class="container">
+            <h1>Submissions - Two Sum</h1>
+            <p>Lịch sử nộp bài mẫu cho giao diện tĩnh.</p>
+          </div>
+        </section>
+        <section class="section section-soft">
+          <div class="container">
+            <nav class="tabs">
+              <a class="tab" href="/problem">Bài tập</a
+              ><a class="tab active" href="/submissions">Đã nộp</a
+              ><a class="tab" href="/leaderboard">Bảng xếp hạng</a
+              ><a class="tab" href="/tutorial">Hướng dẫn</a>
+            </nav>
+            <br />
+            <div class="table-wrap">
+              <table>
+                <tr>
+                  <th>Thời gian</th>
+                  <th>Ngôn ngữ</th>
+                  <th>Trạng thái</th>
+                  <th>Runtime</th>
+                  <th>Memory</th>
+                  <th>Điểm</th>
+                </tr>
+                <tr>
+                  <td>19/06/2026 10:22</td>
+                  <td>Java</td>
+                  <td><span class="badge active">Accepted</span></td>
+                  <td>42 ms</td>
+                  <td>41 MB</td>
+                  <td class="score">100</td>
+                </tr>
+                <tr>
+                  <td>19/06/2026 10:15</td>
+                  <td>C++</td>
+                  <td><span class="badge lock">Wrong Answer</span></td>
+                  <td>18 ms</td>
+                  <td>12 MB</td>
+                  <td class="score">40</td>
+                </tr>
+                <tr>
+                  <td>19/06/2026 09:50</td>
+                  <td>Python</td>
+                  <td><span class="badge draft">Time Limit</span></td>
+                  <td>--</td>
+                  <td>--</td>
+                  <td class="score">60</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+      <div th:replace="~{utils/footer :: siteFooter}"></div>
+    </div>
+    <script src="assets/js/ui.js"></script>
+  </body>
+</html>

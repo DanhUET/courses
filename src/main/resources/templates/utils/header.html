@@ -1,19 +1,183 @@
-<header th:fragment="siteHeader" class="site-header">
+<header th:fragment="siteHeader(activeMenu)" class="site-header">
   <div class="container navbar">
-    <a class="logo" href="/">
-      <span class="logo-mark">D</span><span>CODEUET</span>
+    <a class="logo" th:href="@{/}">
+      <span class="logo-mark">D</span>
+      <span>CODEUET</span>
     </a>
-    <nav class="nav-links">
-      <a class="active" href="/">Trang chủ</a
-      ><a class="" href="/courses">Khóa học</a
-      ><a class="" href="/HELP.md">Luyện tập</a
-      ><a class="" href="/contests">Cuộc thi</a><a class="" href="/blog">Blog</a
-      ><a class="" href="/about">Về chúng tôi</a
-      ><a class="" href="/management">Quản lý</a>
+
+    <!-- Menu desktop -->
+    <nav class="nav-links desktop-nav">
+      <a
+        th:classappend="${activeMenu == 'home'} ? ' active' : ''"
+        th:href="@{/}"
+      >
+        Trang chủ
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'courses'} ? ' active' : ''"
+        th:href="@{/courses}"
+      >
+        Khóa học
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'practice'} ? ' active' : ''"
+        th:href="@{/practice}"
+      >
+        Luyện tập
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'contests'} ? ' active' : ''"
+        th:href="@{/contests}"
+      >
+        Cuộc thi
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'blog'} ? ' active' : ''"
+        th:href="@{/blog}"
+      >
+        Blog
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'about'} ? ' active' : ''"
+        th:href="@{/about}"
+      >
+        Về chúng tôi
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'management'} ? ' active' : ''"
+        th:href="@{/management}"
+      >
+        Quản lý
+      </a>
     </nav>
-    <div class="header-actions">
-      <a class="btn btn-outline" href="/login">Đăng nhập</a
-      ><a class="btn btn-primary" href="/register">Đăng ký</a>
+
+    <!-- Button desktop -->
+    <div class="header-actions desktop-actions">
+      <a class="btn btn-outline" th:href="@{/login}">Đăng nhập</a>
+      <a class="btn btn-primary" th:href="@{/register}">Đăng ký</a>
     </div>
+
+    <!-- Button mở sidebar mobile -->
+    <button class="mobile-menu-btn" type="button" aria-label="Mở menu">
+      ☰
+    </button>
   </div>
+
+  <!-- Overlay khi mở sidebar -->
+  <div class="sidebar-overlay"></div>
+
+  <!-- Sidebar mobile -->
+  <aside class="mobile-sidebar">
+    <div class="sidebar-header">
+      <a class="logo" th:href="@{/}">
+        <span class="logo-mark">D</span>
+        <span>CODEUET</span>
+      </a>
+
+      <button class="sidebar-close" type="button" aria-label="Đóng menu">
+        ×
+      </button>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a
+        th:classappend="${activeMenu == 'home'} ? ' active' : ''"
+        th:href="@{/}"
+      >
+        Trang chủ
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'courses'} ? ' active' : ''"
+        th:href="@{/courses}"
+      >
+        Khóa học
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'practice'} ? ' active' : ''"
+        th:href="@{/practice}"
+      >
+        Luyện tập
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'contests'} ? ' active' : ''"
+        th:href="@{/contests}"
+      >
+        Cuộc thi
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'blog'} ? ' active' : ''"
+        th:href="@{/blog}"
+      >
+        Blog
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'about'} ? ' active' : ''"
+        th:href="@{/about}"
+      >
+        Về chúng tôi
+      </a>
+
+      <a
+        th:classappend="${activeMenu == 'management'} ? ' active' : ''"
+        th:href="@{/management}"
+      >
+        Quản lý
+      </a>
+    </nav>
+
+    <div class="sidebar-actions">
+      <a class="btn btn-outline" th:href="@{/login}">Đăng nhập</a>
+      <a class="btn btn-primary" th:href="@{/register}">Đăng ký</a>
+    </div>
+  </aside>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const openBtn = document.querySelector(".mobile-menu-btn");
+      const closeBtn = document.querySelector(".sidebar-close");
+      const sidebar = document.querySelector(".mobile-sidebar");
+      const overlay = document.querySelector(".sidebar-overlay");
+      const sidebarLinks = document.querySelectorAll(".sidebar-nav a");
+
+      if (!openBtn || !closeBtn || !sidebar || !overlay) {
+        return;
+      }
+
+      function openSidebar() {
+        sidebar.classList.add("active");
+        overlay.classList.add("active");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeSidebar() {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+        document.body.style.overflow = "";
+      }
+
+      openBtn.addEventListener("click", openSidebar);
+      closeBtn.addEventListener("click", closeSidebar);
+      overlay.addEventListener("click", closeSidebar);
+
+      sidebarLinks.forEach(function (link) {
+        link.addEventListener("click", closeSidebar);
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          closeSidebar();
+        }
+      });
+    });
+  </script>
 </header>

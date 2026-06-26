@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Two Sum - CodeUET</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <div th:replace="~{utils/header :: siteHeader('practice')}"></div>
+      <main class="main">
+        <section class="banner">
+          <div class="container">
+            <h1 class="">Two Sum</h1>
+          </div>
+        </section>
+        <section class="section section-soft">
+          <div class="container">
+            <nav class="tabs">
+              <a class="tab active" href="/problem">Bài tập</a
+              ><a class="tab" href="/submissions">Đã nộp</a
+              ><a class="tab" href="/leaderboard">Bảng xếp hạng</a
+              ><a class="tab" href="/tutorial">Hướng dẫn</a>
+            </nav>
+            <br />
+            <div class="split-layout">
+              <article class="card statement">
+                <div class="card-body">
+                  <h2>Đề bài</h2>
+                  <p>
+                    Cho một mảng số nguyên <b>nums</b> và một số nguyên
+                    <b>target</b>, hãy trả về hai chỉ số sao cho tổng hai phần
+                    tử tương ứng bằng target.
+                  </p>
+                  <h3>Ví dụ</h3>
+                  <div class="example-box">
+                    Input: nums = [2,7,11,15], target = 9 Output: [0,1]
+                  </div>
+                  <h3>Ràng buộc</h3>
+                  <ul>
+                    <li>2 &lt;= nums.length &lt;= 10⁴</li>
+                    <li>-10⁹ &lt;= nums[i] &lt;= 10⁹</li>
+                  </ul>
+                  <div class="testcase">
+                    <span><span class="status-dot"></span>Sample test 1</span
+                    ><b>Passed</b>
+                  </div>
+                  <div class="testcase">
+                    <span><span class="status-dot fail"></span>Hidden test</span
+                    ><b>Waiting</b>
+                  </div>
+                </div>
+              </article>
+              <aside>
+                <!-- <div class="editor-card">
+                  <div class="editor-toolbar">
+                    <span>Java 21</span><span>main.java</span>
+                  </div>
+                  <div class="editor-body">
+                    class Solution &#123; public int[] twoSum(int[] nums, int
+                    target) &#123; // Viết lời giải tại đây return new
+                    int[]&#123;0, 1&#125;; &#125; &#125;
+                  </div>
+                </div> -->
+                <div class="editor-card">
+                  <div class="editor-toolbar">
+                    <div class="language-box">
+                      <label for="languageSelect">Ngôn ngữ:</label>
+                      <select id="languageSelect" class="language-select">
+                        <option value="java">Java 21</option>
+                        <option value="cpp">C++17</option>
+                        <option value="c">C</option>
+                        <option value="python">Python 3</option>
+                      </select>
+                    </div>
+
+                    <span id="fileName">Main.java</span>
+                  </div>
+
+                  <textarea
+                    id="codeEditor"
+                    class="editor-body"
+                    spellcheck="false"
+                  ></textarea>
+                </div>
+                <br />
+                <div class="card">
+                  <div class="card-body">
+                    <div class="admin-actions">
+                      <button class="btn btn-outline" data-fake-submit>
+                        Run code</button
+                      ><button class="btn btn-primary" data-fake-submit>
+                        Submit
+                      </button>
+                    </div>
+                    <p data-ui-message class="hint" style="margin-top: 12px">
+                      Không kết nối judge/backend trong bản UI tĩnh.
+                    </p>
+                    <div class="console">
+                      Console output sẽ hiển thị ở đây...
+                    </div>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div th:replace="~{utils/footer :: siteFooter}"></div>
+    </div>
+  </body>
+</html>

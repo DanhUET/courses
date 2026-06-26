@@ -1,4 +1,8 @@
-<aside th:fragment="adminSidebar(activePage)" class="admin-sidebar">
+<aside
+  th:fragment="adminSidebar(activePage)"
+  class="admin-sidebar"
+  id="adminSidebar"
+>
   <div class="admin-brand"><span class="logo-mark">D</span>UETCODE</div>
 
   <nav class="admin-nav">
@@ -40,17 +44,10 @@
     <a th:href="@{/}"> <span>🏠</span>Client UI </a>
   </nav>
 
-  <!-- <div
-    style="
-      position: absolute;
-      bottom: 18px;
-      left: 18px;
-      right: 18px;
-      color: #94a3b8;
-      font-size: 13px;
-    "
-  >
+  <div class="admin-sidebar-footer">
     Logged in as:<br />
-    <b style="color: #fff">CODEUET</b>
-  </div> -->
+    <b>CODEUET</b>
+  </div>
 </aside>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>

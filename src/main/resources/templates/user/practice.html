@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài tập - CodeUET</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <data th:replace="~{utils/header :: siteHeader('practice')}"></data>
+      <main class="main">
+        <section class="banner">
+          <div class="container">
+            <h1>Bài tập lập trình</h1>
+            <p>
+              Trang luyện tập tương tự `coding-exercise/show.html`: có filter,
+              danh sách bài, độ khó và trạng thái.
+            </p>
+          </div>
+        </section>
+        <section class="section section-soft">
+          <div class="container">
+            <div class="toolbar">
+              <div class="search-box">
+                <input placeholder="Tìm bài tập..." /><select>
+                  <option>Độ khó</option>
+                  <option>Easy</option>
+                  <option>Medium</option>
+                  <option>Hard</option>
+                </select>
+                <!-- <select>
+                  <option>Ngôn ngữ</option>
+                  <option>Java</option>
+                  <option>C++</option>
+                  <option>Python</option>
+                </select> -->
+              </div>
+              <div class="pill-row">
+                <span class="pill green">Đã giải: 18</span
+                ><span class="pill orange">Đang làm: 7</span
+                ><span class="pill gray">Tổng: 120</span>
+              </div>
+            </div>
+            <div class="grid">
+              <a class="card problem-card" href="/problem"
+                ><div>
+                  <h3 class="card-title">Two Sum</h3>
+                  <p class="card-text">
+                    Cho mảng số nguyên, tìm hai chỉ số có tổng bằng target.
+                  </p>
+                  <div class="problem-meta">
+                    <span class="pill green">Easy</span
+                    ><span class="pill gray">Array</span
+                    ><span class="pill gray">HashMap</span>
+                  </div>
+                </div>
+                <span class="btn btn-outline">Làm bài</span></a
+              >
+              <a class="card problem-card" href="/problem"
+                ><div>
+                  <h3 class="card-title">Valid Parentheses</h3>
+                  <p class="card-text">
+                    Kiểm tra chuỗi ngoặc có hợp lệ bằng stack.
+                  </p>
+                  <div class="problem-meta">
+                    <span class="pill green">Easy</span
+                    ><span class="pill gray">Stack</span>
+                  </div>
+                </div>
+                <span class="btn btn-outline">Làm bài</span></a
+              >
+              <a class="card problem-card" href="/problem"
+                ><div>
+                  <h3 class="card-title">
+                    Longest Substring Without Repeating Characters
+                  </h3>
+                  <p class="card-text">
+                    Tìm độ dài chuỗi con dài nhất không có ký tự lặp.
+                  </p>
+                  <div class="problem-meta">
+                    <span class="pill orange">Medium</span
+                    ><span class="pill gray">Sliding Window</span>
+                  </div>
+                </div>
+                <span class="btn btn-outline">Làm bài</span></a
+              >
+              <a class="card problem-card" href="/problem"
+                ><div>
+                  <h3 class="card-title">Merge K Sorted Lists</h3>
+                  <p class="card-text">Gộp K danh sách liên kết đã sắp xếp.</p>
+                  <div class="problem-meta">
+                    <span class="pill red">Hard</span
+                    ><span class="pill gray">Heap</span
+                    ><span class="pill gray">Linked List</span>
+                  </div>
+                </div>
+                <span class="btn btn-outline">Làm bài</span></a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+      <div th:replace="~{utils/footer :: siteFooter}"></div>
+    </div>
+  </body>
+</html>

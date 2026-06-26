@@ -54,4 +54,19 @@ public class AuthController {
     public String aboutPage() {
         return "user/about";
     }
+
+    @GetMapping("/practice")
+    public String practicePage() {
+        return "user/practice";
+    }
+
+    @GetMapping("/problem")
+    public String problemPage() {
+        return "user/problem";
+    }
+
+    @GetMapping("/submissions")
+    public String submissionsPage() {
+        return "user/submissions";
+    }
 }
